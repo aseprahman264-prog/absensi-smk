@@ -1,0 +1,262 @@
+/* ============================================================
+   STYLING GLOBAL SWEETALERT2 LUX (PORTRAIT & MODERN)
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. VARIASI SUCCESS (HIJAU / BIRU PILL)
+   ------------------------------------------------------------ */
+.swal2-popup-lux {
+    width: 330px !important;
+    border-radius: 16px !important;
+    padding: 28px 24px 24px 24px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.swal2-popup-lux .swal2-title {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #10B981 !important;
+    margin-top: 14px !important;
+    margin-bottom: 2px !important;
+}
+
+.swal2-popup-lux .swal2-html-container {
+    font-size: 13px !important;
+    color: #4B5563 !important;
+    font-weight: 500 !important;
+    margin: 6px 0 22px 0 !important;
+    line-height: 1.4 !important;
+}
+
+.swal2-popup-lux .swal2-icon.swal2-success {
+    border-color: #A7F3D0 !important;
+    color: #10B981 !important;
+    margin: 4px auto 0 auto !important;
+    transform: scale(0.85);
+}
+
+.swal2-popup-lux .swal2-icon.swal2-success [class^='swal2-success-line'] {
+    background-color: #10B981 !important;
+}
+
+.swal2-confirm-lux {
+    background: #00A3FF !important;
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+    padding: 10px 34px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(0, 163, 255, 0.35) !important;
+    transition: all 0.2s ease !important;
+    outline: none !important;
+    cursor: pointer;
+}
+
+.swal2-confirm-lux:hover {
+    background: #0088E0 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 18px rgba(0, 163, 255, 0.45) !important;
+}
+
+/* ------------------------------------------------------------
+   2. VARIASI ERROR / GAGAL (MERAH SOFT)
+   ------------------------------------------------------------ */
+.swal2-popup-lux-error {
+    width: 330px !important;
+    border-radius: 16px !important;
+    padding: 28px 24px 24px 24px !important;
+    box-shadow: 0 10px 30px rgba(239, 68, 68, 0.12) !important;
+}
+
+.swal2-popup-lux-error .swal2-title {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #EF4444 !important;
+    margin-top: 14px !important;
+    margin-bottom: 2px !important;
+}
+
+.swal2-popup-lux-error .swal2-html-container {
+    font-size: 13px !important;
+    color: #4B5563 !important;
+    font-weight: 500 !important;
+    margin: 6px 0 22px 0 !important;
+    line-height: 1.4 !important;
+}
+
+.swal2-popup-lux-error .swal2-icon.swal2-error {
+    border-color: #FECACA !important;
+    color: #EF4444 !important;
+    margin: 4px auto 0 auto !important;
+    transform: scale(0.85);
+}
+
+.swal2-popup-lux-error .swal2-icon.swal2-error [class^='swal2-x-mark-line'] {
+    background-color: #EF4444 !important;
+}
+
+.swal2-confirm-lux-error {
+    background: #EF4444 !important;
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+    padding: 10px 34px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(239, 68, 68, 0.35) !important;
+    transition: all 0.2s ease !important;
+    outline: none !important;
+    cursor: pointer;
+}
+
+.swal2-confirm-lux-error:hover {
+    background: #DC2626 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 18px rgba(239, 68, 68, 0.45) !important;
+}
+
+/* ------------------------------------------------------------
+   3. VARIASI WARNING / PERINGATAN (KUNING / ORANYE)
+   ------------------------------------------------------------ */
+.swal2-popup-lux-warning {
+    width: 330px !important;
+    border-radius: 16px !important;
+    padding: 28px 24px 24px 24px !important;
+    box-shadow: 0 10px 30px rgba(245, 158, 11, 0.12) !important;
+}
+
+.swal2-popup-lux-warning .swal2-title {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #F59E0B !important;
+    margin-top: 14px !important;
+    margin-bottom: 2px !important;
+}
+
+.swal2-popup-lux-warning .swal2-html-container {
+    font-size: 13px !important;
+    color: #4B5563 !important;
+    font-weight: 500 !important;
+    margin: 6px 0 22px 0 !important;
+    line-height: 1.4 !important;
+}
+
+.swal2-popup-lux-warning .swal2-icon.swal2-warning {
+    border-color: #FDE68A !important;
+    color: #F59E0B !important;
+    margin: 4px auto 0 auto !important;
+    transform: scale(0.85);
+}
+
+.swal2-confirm-lux-warning {
+    background: #F59E0B !important;
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+    padding: 10px 34px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35) !important;
+    transition: all 0.2s ease !important;
+    outline: none !important;
+    cursor: pointer;
+}
+
+.swal2-confirm-lux-warning:hover {
+    background: #D97706 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* ------------------------------------------------------------
+   4. VARIASI KONFIRMASI (2 TOMBOL: YA / BATAL / HAPUS)
+   ------------------------------------------------------------ */
+.swal2-popup-lux-confirm {
+    width: 340px !important;
+    border-radius: 16px !important;
+    padding: 28px 22px 24px 22px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.swal2-popup-lux-confirm .swal2-title {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #1E293B !important;
+    margin-top: 12px !important;
+    margin-bottom: 2px !important;
+}
+
+.swal2-popup-lux-confirm .swal2-html-container {
+    font-size: 13px !important;
+    color: #64748B !important;
+    font-weight: 500 !important;
+    margin: 6px 0 20px 0 !important;
+}
+
+/* Kontainer Tombol Berjajar Rapi */
+.swal2-popup-lux-confirm .swal2-actions {
+    display: flex !important;
+    gap: 10px !important;
+    width: 100% !important;
+    margin-top: 10px !important;
+    justify-content: center !important;
+}
+
+/* Tombol Eksekusi / Ya / Hapus (Primary) */
+.swal2-confirm-lux-btn {
+    background: #2563EB !important;
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+    padding: 10px 18px !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer;
+    flex: 1;
+}
+
+.swal2-confirm-lux-btn:hover {
+    background: #1D4ED8 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Tombol Khusus Hapus (Red Danger) */
+.swal2-confirm-lux-danger {
+    background: #EF4444 !important;
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+    padding: 10px 18px !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3) !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer;
+    flex: 1;
+}
+
+.swal2-confirm-lux-danger:hover {
+    background: #DC2626 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Tombol Batal (Secondary Gray) */
+.swal2-cancel-lux-btn {
+    background: #F1F5F9 !important;
+    color: #475569 !important;
+    border-radius: 10px !important;
+    padding: 10px 18px !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+    border: 1px solid #CBD5E1 !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer;
+    flex: 1;
+}
+
+.swal2-cancel-lux-btn:hover {
+    background: #E2E8F0 !important;
+    color: #1E293B !important;
+}

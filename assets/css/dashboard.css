@@ -1,0 +1,99 @@
+/* --- LAYOUT GLOBAL & SEAMLESS TOP NAVBAR --- */
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8fafc;
+}
+
+.main-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* TOP NAVBAR SEAMLESS */
+.top-navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+.header-icon-wrapper {
+    width: 32px;
+    height: 32px;
+    background: #eff6ff;
+    border-radius: 8px;
+}
+
+.header-time-pill {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 6px 14px;
+    border-radius: 12px;
+}
+
+.badge-wib {
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+.divider-dot {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* KONTEN DASHBOARD UTAMA */
+.dashboard-wrapper {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+}
+
+/* CARDS STYLING */
+.card-solid-green { background: #059669; color: #ffffff; border-radius: 18px; padding: 18px; }
+.card-solid-orange { background: #ea580c; color: #ffffff; border-radius: 18px; padding: 18px; }
+.card-solid-red { background: #e11d48; color: #ffffff; border-radius: 18px; padding: 18px; }
+
+.card-icon-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.card-soft-stat { border-radius: 18px; padding: 16px; border: 1px solid transparent; }
+.card-soft-blue { background: #eff6ff; }
+.card-soft-purple { background: #faf5ff; }
+.card-soft-amber { background: #fffbeb; }
+
+.icon-box-blue { width: 42px; height: 42px; background: #2563eb; color: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.icon-box-purple { width: 42px; height: 42px; background: #a855f7; color: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.icon-box-amber { width: 42px; height: 42px; background: #d97706; color: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+
+.card-folder { border-radius: 18px; padding: 18px; border: 1px solid #f1f5f9; }
+.card-folder-purple { background: #faf5ff; }
+.card-folder-mint { background: #f0fdf4; }
+.card-folder-pink { background: #fff1f2; }
+
+.card-persen-guru {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 10px 20px rgba(5, 150, 105, 0.15);
+}
+
+.progress-guru-bg { background: rgba(255, 255, 255, 0.2); height: 8px; border-radius: 10px; overflow: hidden; }
+.progress-guru-bar { background: #ffffff; height: 100%; border-radius: 10px; }
