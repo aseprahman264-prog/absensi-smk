@@ -1,0 +1,8 @@
+{
+  "name": "absensi-smk",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": "20.x"
+  }
+}
