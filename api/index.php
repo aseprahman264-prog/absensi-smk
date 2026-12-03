@@ -4,6 +4,7 @@ $uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
 // Jika membuka halaman utama (/), arahkan ke index.php di root
 if ($uri === '/' || $uri === '') {
+    chdir(dirname(__DIR__));
     require __DIR__ . '/../index.php';
     exit;
 }
